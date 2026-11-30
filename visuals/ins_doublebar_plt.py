@@ -1,6 +1,5 @@
 import pandas as pd
 import numpy as np
-import seaborn as sns
 import matplotlib.pyplot as plt
 
 westwood = pd.read_csv('main/data/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
