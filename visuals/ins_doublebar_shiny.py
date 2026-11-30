@@ -6,8 +6,8 @@ from shiny.express import input, render, ui
 
 # Using shiny for more visually-appealing double bar graph + user-interactive
 
-westwood = pd.read_csv('main/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
-los_angeles = pd.read_csv('main/merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+westwood = pd.read_csv('main/data/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+los_angeles = pd.read_csv('main/data/merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
 
 def yearly_cts(df):
     years = pd.to_datetime(df['ACTIVITY DATE'].str.strip(), format='mixed', errors='coerce').dt.year

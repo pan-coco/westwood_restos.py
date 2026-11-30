@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 import plotly.express as px
 
-DATA_PATH = 'main/merged_inspections_violations_zipcodes.csv'
+DATA_PATH = 'main/data/merged_inspections_violations_zipcodes.csv'
 MAX_OPEN = 3        
 PAGE_SIZE = 10      
 

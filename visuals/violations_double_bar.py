@@ -3,8 +3,8 @@ import numpy as np
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-westwood = pd.read_csv('westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
-los_angeles = pd.read_csv('merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+westwood = pd.read_csv('main/data/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+los_angeles = pd.read_csv('main/data/merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
 
 # Created a copy (that only has violations)
 westwood_viol = westwood[westwood['VIOLATION CODE'].notna()].copy()

@@ -3,8 +3,8 @@ import numpy as np
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-westwood = pd.read_csv('main/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
-los_angeles = pd.read_csv('main/merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+westwood = pd.read_csv('main/data/westwood.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
+los_angeles = pd.read_csv('main/data/merged_inspections_violations_zipcodes.csv', encoding='cp1252', dtype={'FACILITY ZIP': str})
 
 # # Comparing number of inspections
 # westwood['ACTIVITY DATE'] = pd.to_datetime(westwood['ACTIVITY DATE'].str.strip(), format='mixed', errors='coerce').dt.strftime('%Y')
