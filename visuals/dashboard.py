@@ -113,7 +113,20 @@ if 'open_ids' not in st.session_state:
 if 'last_query' not in st.session_state:
     st.session_state.last_query = ''
 
-st.title("LA Restaurant Inspections and Violations")
+st.title(
+    "LA Restaurant Lookup",
+    anchor=False, 
+    width='content',
+    text_alignment='center'
+    )
+
+st.subheader(
+    "Inspections and Violations ",
+    anchor=False,
+    divider='blue',
+    width='content'
+    )
+
 query = st.text_input("Search by zip code, city, or neighborhood")
 
 # When user makes new search, close everything and return to original page
